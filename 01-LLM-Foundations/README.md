@@ -4,6 +4,10 @@
 
 ## 1. How does an LLM generate an answer?
 
+![How does an LLM generate an answer? infographic](../images/Next-Token%20Prediction%20Explained.png)
+
+**Note:** The illustration shows greedy decoding as a simplified example. During generation, a model may instead sample from the predicted probability distribution; it does not always select the highest-probability token.
+
 **In simple words:** A text-generating LLM generally predicts the next token from the preceding context, appends it, and repeats until the response ends.
 
 **Everyday example / mental model:** Prompt → next-token probabilities → selected token → repeat
