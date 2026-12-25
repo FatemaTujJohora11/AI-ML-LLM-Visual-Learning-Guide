@@ -4,6 +4,8 @@
 
 ## 30. From Bag-of-Words to LLMs
 
+![From Bag-of-Words to LLMs infographic](../images/30-nlp-evolution.png)
+
 **In simple words:** NLP has evolved across multiple approaches, including word-count features, n-grams, recurrent networks, LSTMs, Transformers, and large language models. These methods are not a single strict lineage, but form a useful beginner learning sequence.
 
 **Everyday example / mental model:** Bag-of-Words → N-grams → RNN → LSTM → Transformer → LLM
@@ -12,4 +14,4 @@
 
 ---
 
-*Illustrations for these concepts will be added as original images are prepared and verified.*
+*Original learning illustrations are included above. Refer to the written explanations for precise definitions.*
