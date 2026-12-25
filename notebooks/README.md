@@ -1,5 +1,7 @@
-# Hands-on notebooks (planned)
+# Hands-on Kaggle notebooks
 
-Small beginner-friendly Google Colab and Kaggle notebooks will be added after the visual guide is organized. Planned examples include tokenization, embeddings, prompting, evaluation metrics and simple API request patterns.
+[01 — Understanding Next-token Prediction](https://www.kaggle.com/code/fatematujjohora11/understanding-next-token-prediction-llm-basics01)
 
-No code has been published in this folder yet.
+Next: Tokenization and Embeddings.
+
+[Back to learning guide](../README.md)
