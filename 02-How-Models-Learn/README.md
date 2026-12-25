@@ -4,6 +4,8 @@
 
 ## 11. What is a Loss Function?
 
+![What is a Loss Function? infographic](../images/11-loss.png)
+
 **In simple words:** A loss function quantifies how poorly a prediction matches the target according to a chosen objective.
 
 **Everyday example / mental model:** Target = 10, prediction = 6; a suitable loss assigns a penalty to the mismatch.
@@ -13,6 +15,8 @@
 ---
 
 ## 12. What is Gradient Descent?
+
+![What is Gradient Descent? infographic](../images/12-gradient-descent.png)
 
 **In simple words:** Gradient descent is an optimization method that updates parameters in a direction intended to reduce a loss function.
 
@@ -24,6 +28,8 @@
 
 ## 13. What is a Learning Rate?
 
+![What is a Learning Rate? infographic](../images/13-learning-rate.png)
+
 **In simple words:** The learning rate scales the size of each optimizer update.
 
 **Everyday example / mental model:** Tiny downhill steps may take longer; excessively large steps may overshoot.
@@ -33,6 +39,8 @@
 ---
 
 ## 14. What is Backpropagation?
+
+![What is Backpropagation? infographic](../images/14-backpropagation.png)
 
 **In simple words:** Backpropagation efficiently computes derivatives of a neural network's loss with respect to its parameters using the chain rule.
 
@@ -44,6 +52,8 @@
 
 ## 15. Epoch, Batch & Batch Size
 
+![Epoch, Batch & Batch Size infographic](../images/15-epoch-batch.png)
+
 **In simple words:** An epoch is one pass over the training dataset. A batch is a subset processed together. Batch size is the number of examples in that subset.
 
 **Everyday example / mental model:** Read the whole book once (epoch), several pages at a time (batch), with a chosen number of pages (batch size).
@@ -54,6 +64,8 @@
 
 ## 16. Underfitting, Overfitting & Good Fit
 
+![Underfitting, Overfitting & Good Fit infographic](../images/16-model-fit.png)
+
 **In simple words:** Underfitting means a model cannot capture important patterns; overfitting means it adapts too closely to training data and may generalize poorly.
 
 **Everyday example / mental model:** Not studying enough vs. memorizing practice answers vs. learning principles that transfer to new exam questions.
@@ -62,4 +74,4 @@
 
 ---
 
-*Illustrations for these concepts will be added as original images are prepared and verified.*
+*Original learning illustrations are included where available. Refer to the written explanations for precise definitions.*
