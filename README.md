@@ -34,7 +34,7 @@ These are **educational explanations**, not claims of clinical or production sui
 
 ## Visuals and practice notebooks
 
-The notes are available now, with 21 infographics across Parts 3–6. Additional infographic files and runnable notebooks will be added gradually. Notebooks are **planned**, not yet included; the repository intentionally does not link to missing images or notebook files.
+The notes are available now, with 36 infographics across Parts 1–6. Additional infographic files and runnable notebooks will be added gradually. Notebooks are **planned**, not yet included; the repository intentionally does not link to missing images or notebook files.
 
 ## LinkedIn learning series
 
@@ -44,7 +44,7 @@ The notes are available now, with 21 infographics across Parts 3–6. Additional
 
 - [x] Organize 37 introductory concepts into six learning paths
 - [x] Write beginner-friendly explanations, examples and key takeaways
-- [ ] Add original infographics for each concept (21 of 37 uploaded)
+- [ ] Add original infographics for each concept (36 of 37 uploaded)
 - [ ] Add small runnable Google Colab notebooks
 - [ ] Publish selected notebooks on Kaggle
 
