@@ -58,7 +58,7 @@
 
 **Everyday example / mental model:** Coffee-shop name: `Morning Coffee` versus `Moonlight Beans & Dreams`.
 
-**Key takeaway:** Temperature controls randomness, not factual correctness.
+**Key takeaway:** Temperature influences sampling randomness, not factual correctness or creativity directly.
 
 ---
 
@@ -70,7 +70,7 @@
 
 **Everyday example / mental model:** Top-k = 5 considers five candidates; Top-p = 0.9 retains tokens totaling at least 90% probability.
 
-**Key takeaway:** Both are sampling controls.
+**Key takeaway:** Both are sampling controls. After filtering, retained probabilities are normalized before sampling. A complete probability distribution must sum to 1.
 
 ---
 
@@ -78,7 +78,7 @@
 
 ![What is an API? infographic](../images/37-api.png)
 
-**In simple words:** An application programming interface specifies how software components exchange requests and responses. An AI API lets an application ask an AI service to process input.
+**In simple words:** An application programming interface specifies how software components interact. Request-response is one common interaction pattern. An AI API lets an application ask an AI service to process input.
 
 **Everyday example / mental model:** A restaurant waiter carries an order to the kitchen and brings back the result.
 
