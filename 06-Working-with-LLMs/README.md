@@ -64,7 +64,7 @@
 
 ## 36. What are Top-k and Top-p?
 
-![What are Top-k and Top-p? infographic](../images/36-top-k-top-p.png)
+![What are Top-k and Top-p? infographic](../images/Top-k%20and%20Top-p%20Sampling%20Guide.png)
 
 **In simple words:** Top-k restricts selection to a fixed number of most probable tokens. Top-p includes the smallest set whose cumulative probability reaches a threshold.
 
