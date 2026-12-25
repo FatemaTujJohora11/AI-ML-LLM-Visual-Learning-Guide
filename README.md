@@ -34,7 +34,10 @@ These are **educational explanations**, not claims of clinical or production sui
 
 ## Visuals and practice notebooks
 
-All 37 introductory concepts now have written explanations and accompanying infographics across Parts 1–6. Technical review and runnable notebooks are planned next. Notebooks are **planned**, not yet included; the repository intentionally does not link to missing images or notebook files.
+All 37 introductory concepts have written explanations and accompanying infographics. Hands-on practice notebooks are being published on Kaggle.
+
+- [Notebook 01 — Understanding Next-token Prediction](https://www.kaggle.com/code/fatematujjohora11/understanding-next-token-prediction-llm-basics01)
+- [Notebook roadmap](notebooks/README.md)
 
 ## LinkedIn learning series
 
@@ -45,8 +48,8 @@ All 37 introductory concepts now have written explanations and accompanying info
 - [x] Organize 37 introductory concepts into six learning paths
 - [x] Write beginner-friendly explanations, examples and key takeaways
 - [x] Add infographics for each concept (37 of 37 uploaded)
-- [ ] Add small runnable Google Colab notebooks
-- [ ] Publish selected notebooks on Kaggle
+- [x] Publish the first Kaggle notebook
+- [ ] Expand the Kaggle notebook series
 
 ## Attribution and re-use
 
