@@ -66,7 +66,7 @@
 
 ![What is a Confusion Matrix? infographic](../images/22-confusion-matrix.png)
 
-**In simple words:** A confusion matrix counts predicted versus actual classes, showing true positives, true negatives, false positives, and false negatives.
+**In simple words:** A confusion matrix counts actual versus predicted classes. For binary classification, its four outcomes are true positives, true negatives, false positives, and false negatives. Multiclass matrices have one row and column per class.
 
 **Everyday example / mental model:** Predict whether a student is present or absent; each prediction falls into a correct or incorrect category.
 
@@ -78,7 +78,7 @@
 
 ![Accuracy, Precision, Recall & F1 Score infographic](../images/23-classification-metrics.png)
 
-**In simple words:** Accuracy is the fraction of all predictions that are correct. Precision is TP/(TP+FP). Recall is TP/(TP+FN). F1 is the harmonic mean of precision and recall.
+**In simple words:** Accuracy is the fraction of all predictions that are correct. Precision is TP/(TP+FP). Recall is TP/(TP+FN). F1 is the harmonic mean of precision and recall: 2 × precision × recall / (precision + recall). These formulas describe binary classification for a chosen positive class. When a denominator is zero, the metric may be undefined; software can apply an explicit convention.
 
 **Everyday example / mental model:** For detecting red apples: precision asks how many selected apples are truly red; recall asks how many red apples were found.
 
