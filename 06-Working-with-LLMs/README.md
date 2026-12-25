@@ -4,6 +4,8 @@
 
 ## 31. What is a Prompt?
 
+![What is a Prompt? infographic](../images/31-prompt.png)
+
 **In simple words:** A prompt is input supplied to an AI model to guide its response.
 
 **Everyday example / mental model:** `Explain Canadian winters in three simple sentences.`
@@ -13,6 +15,8 @@
 ---
 
 ## 32. System Prompt vs. User Prompt
+
+![System Prompt vs. User Prompt infographic](../images/32-system-vs-user-prompt.png)
 
 **In simple words:** System instructions guide an assistant's overall behavior; a user prompt usually supplies the immediate request.
 
@@ -24,6 +28,8 @@
 
 ## 33. What is Prompt Engineering?
 
+![What is Prompt Engineering? infographic](../images/33-prompt-engineering.png)
+
 **In simple words:** Prompt engineering means designing and refining inputs to help obtain outputs suited to a task.
 
 **Everyday example / mental model:** Improve `Explain AI` to `Explain AI to a 10-year-old using an everyday example in three sentences.`
@@ -33,6 +39,8 @@
 ---
 
 ## 34. Zero-shot vs. Few-shot Prompting
+
+![Zero-shot vs. Few-shot Prompting infographic](../images/34-zero-shot-few-shot.png)
 
 **In simple words:** Zero-shot prompts supply no examples; few-shot prompts give a few examples to demonstrate the desired pattern.
 
@@ -44,6 +52,8 @@
 
 ## 35. What is Temperature?
 
+![What is Temperature? infographic](../images/35-temperature.png)
+
 **In simple words:** Temperature is a sampling parameter controlling how sharply output token probabilities are weighted. Lower values generally produce more predictable text; higher values encourage more variety.
 
 **Everyday example / mental model:** Coffee-shop name: `Morning Coffee` versus `Moonlight Beans & Dreams`.
@@ -53,6 +63,8 @@
 ---
 
 ## 36. What are Top-k and Top-p?
+
+![What are Top-k and Top-p? infographic](../images/36-top-k-top-p.png)
 
 **In simple words:** Top-k restricts selection to a fixed number of most probable tokens. Top-p includes the smallest set whose cumulative probability reaches a threshold.
 
@@ -64,6 +76,8 @@
 
 ## 37. What is an API?
 
+![What is an API? infographic](../images/37-api.png)
+
 **In simple words:** An application programming interface specifies how software components exchange requests and responses. An AI API lets an application ask an AI service to process input.
 
 **Everyday example / mental model:** A restaurant waiter carries an order to the kitchen and brings back the result.
@@ -72,4 +86,4 @@
 
 ---
 
-*Illustrations for these concepts will be added as original images are prepared and verified.*
+*Original learning illustrations are included above. Refer to the written explanations for precise definitions.*
